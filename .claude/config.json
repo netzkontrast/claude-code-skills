@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "sqlite-explorer": {
+      "command": "python3",
+      "args": [
+        "${PWD}/.jules/sqlite-explorer-fastmcp-mcp-server/sqlite_explorer.py"
+      ],
+      "env": {
+        "SQLITE_DB_PATH": "${PWD}/.jules/workspace/test.db"
+      }
+    },
+    "context-mode": {
+      "command": "npx",
+      "args": ["-y", "context-mode"]
+    }
+  }
+}
